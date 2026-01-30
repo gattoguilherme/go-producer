@@ -1,4 +1,4 @@
 ## Run Kafka
 sudo docker run -p 9092:9092 apache/kafka:3.7.0
 
-docker compose logs -f producer
+docker compose logs -f go-producer
